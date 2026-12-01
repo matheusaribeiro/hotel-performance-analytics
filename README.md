@@ -138,6 +138,21 @@ At first, Revenue + Lost Revenue did not equal Total Booking Value. I traced the
 
 ---
 
+## 🤖 Built with AI
+
+I built the analysis myself in Excel. AI came in at the end, to review and polish the finished work.
+
+| I built | AI helped with | I decided and validated |
+|---|---|---|
+| Power Query: cleaning, merges and derived columns (`Nights`, `BookingValue`, age bands) | A review of the finished workbook, with a list of suggested fixes | Which suggestions to apply |
+| Power Pivot star schema, including the CheckInDate relationship decision | Currency and number formats, and the KPI card layout | Every number on the dashboard |
+| 11 DAX measures, including `Pending Revenue` | The *About* sheet and the data model diagram for viewers without Power Pivot | The reconciliation of every booking status |
+| The dashboard, its charts and slicers | Dashboard screenshots, deck edits, this README and the repository setup | Insights and recommendations |
+
+**Tools:** Claude, working on the Excel workbook.
+
+---
+
 ## 📚 Lessons learned
 
 - `CALCULATE` needs a measure or an aggregation as its first argument, never a bare column.
